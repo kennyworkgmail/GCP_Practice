@@ -17,7 +17,7 @@ def health():
     
 @app.get("/test")
 def test():
-    return {"string": "test"}
+    return {"message": "test"}
 
 @app.get("/version")
 def version():
