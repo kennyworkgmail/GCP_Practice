@@ -11,11 +11,14 @@ def root():
         "branch": os.getenv("APP_BRANCH", "main"),
     }
 
-
 @app.get("/health")
 def health():
     return {"status": "ok"}
+    
+@app.get("/test")
+def test():
+    return {"string": "test"}
 
-@app.get("/string")
-def string():
-    return {"string": "string"}
+@app.get("/version")
+def version():
+    return {"version": "v3"}
