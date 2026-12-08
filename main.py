@@ -16,6 +16,6 @@ def root():
 def health():
     return {"status": "ok"}
 
-@app.get("/health")
-def health():
+@app.get("/string")
+def string():
     return {"string": "string"}
